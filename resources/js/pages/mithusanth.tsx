@@ -171,6 +171,8 @@ const skills = [
     { name: 'MySQL', level: 80 },
     { name: 'Inertia.js', level: 85 },
     { name: 'REST APIs', level: 88 },
+    { name: 'NestJS', level: 75 },
+    { name: 'PostgreSQL', level: 75 },
 ];
 
 /* ============================================================
