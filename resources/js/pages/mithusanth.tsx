@@ -41,6 +41,31 @@ const ME = {
 
 const projects: Project[] = [
     {
+        id: 4,
+        title: 'ValleyFix',
+        tagline: 'Home repair bookings across South Wales',
+        desc: 'Home-repair service platform where customers book technicians and admins run the marketplace.',
+        tech: ['Next.js', 'React', 'NestJS', 'Prisma', 'PostgreSQL'],
+        year: '2026',
+        status: 'In Progress',
+        color: '#38bdf8',
+        github: 'https://github.com/Jack-Mithu/ValleyFix',
+        live: null,
+        images: ['/images/valleyfixHome.png'],
+        purpose: 'Make it easy for households to book trusted local technicians for repairs, maintenance and everyday home services.',
+        overview: 'ValleyFix is a full-stack home-repair platform covering Cardiff, Swansea and the valleys in between. Customers book vetted technicians, technicians manage their jobs, and admins oversee the marketplace.',
+        challenge: 'Customers, technicians and admins each need a different view of the same booking, and technicians have to be approved before they can take work.',
+        solution: 'A Next.js web app backed by a NestJS REST API with JWT authentication and a PostgreSQL database managed through Prisma, with separate areas for each role.',
+        features: [
+            'Guided booking flow with saved customer addresses',
+            'Customer dashboard for tracking bookings',
+            'Technician services, service areas and weekly availability',
+            'Admin approval process for new technicians',
+            'Email updates for bookings, password resets and approvals',
+            'Audit log of platform activity',
+        ],
+    },
+    {
         id: 1,
         title: 'ShelfSmart',
         tagline: 'Smart inventory for retail',
